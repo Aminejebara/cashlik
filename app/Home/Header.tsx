@@ -1,3 +1,4 @@
+// taoo/app/Home/Header.tsx
 import React from 'react';
 import { View, Text, TextInput, TouchableOpacity, Image } from 'react-native';
 import { Search, User } from 'lucide-react-native';
@@ -47,7 +48,7 @@ export default function Header({ points, onAccountClick, onPointsClick }: Header
         </TouchableOpacity>
         
         <Image 
-          source={theme === 'dark' ? require('../../assets/taoo_white.png') : require('../../assets/taoo_black 1.png')}
+          source={theme === 'dark' ? require('../../assets/taoo_white.png') : require('../../assets/taoo_black1.png')}
           style={{ width: 80, height: 30, resizeMode: 'contain' }}
         />
         
@@ -70,7 +71,7 @@ export default function Header({ points, onAccountClick, onPointsClick }: Header
           </Text>
           <View style={{ marginLeft: 4 }}>
             <Image 
-              source={require('../../assets/Image+Background.png')}
+              source={require('../../assets/coin.png')}
               style={{ width: 16, height: 16 }}
             />
           </View>

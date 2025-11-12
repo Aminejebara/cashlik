@@ -432,7 +432,7 @@ export default function AuthPage({ onAuthSuccess, onBack }: AuthPageProps) {
             )}
             <View style={styles.logoContainer}>
              <Image 
-            source={require('../assets/taoo_black 1.png')}
+            source={require('../assets/taoo_black1.png')}
             style={styles.logoImage}
             resizeMode="contain"
           />
